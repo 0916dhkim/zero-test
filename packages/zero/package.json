@@ -1,0 +1,32 @@
+{
+  "name": "@zero-test/zero",
+  "type": "module",
+  "version": "0.0.0",
+  "packageManager": "pnpm@10.12.1",
+  "exports": {
+    ".": {
+      "import": {
+        "@zero-test/ts": "./index.ts",
+        "default": "./index.ts"
+      },
+      "require": {
+        "@zero-test/ts": "./index.ts",
+        "default": "./index.ts"
+      }
+    },
+    "./*": {
+      "import": {
+        "@zero-test/ts": "./*.ts",
+        "default": "./*.ts"
+      },
+      "require": {
+        "@zero-test/ts": "./*.ts",
+        "default": "./*.ts"
+      }
+    }
+  },
+  "dependencies": {
+    "@rocicorp/zero": "^0.24.3000000000",
+    "zod": "^4.1.13"
+  }
+}
