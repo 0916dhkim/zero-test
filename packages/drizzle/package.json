@@ -1,0 +1,42 @@
+{
+  "name": "@zero-test/drizzle",
+  "type": "module",
+  "version": "0.0.0",
+  "scripts": {
+    "generate": "drizzle-kit generate && drizzle-zero generate"
+  },
+  "exports": {
+    ".": {
+      "import": {
+        "@zero-test/ts": "./index.ts",
+        "default": "./index.ts"
+      },
+      "require": {
+        "@zero-test/ts": "./index.ts",
+        "default": "./index.ts"
+      }
+    },
+    "./*": {
+      "import": {
+        "@zero-test/ts": "./*.ts",
+        "default": "./*.ts"
+      },
+      "require": {
+        "@zero-test/ts": "./*.ts",
+        "default": "./*.ts"
+      }
+    }
+  },
+  "dependencies": {
+    "@rocicorp/zero": "^0.24.3000000000",
+    "dotenv": "^17.2.3",
+    "drizzle-orm": "^0.44.7",
+    "drizzle-zero": "^0.16.2",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.15.6",
+    "drizzle-kit": "^0.31.7",
+    "tsx": "^4.20.6"
+  }
+}

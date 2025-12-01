@@ -1,20 +1,11 @@
-import { createSchema, table, string, number } from "@rocicorp/zero";
 import { ANYONE_CAN_DO_ANYTHING, definePermissions } from "@rocicorp/zero";
-
-const message = table("message")
-  .columns({
-    id: string(),
-    body: string(),
-    createdAt: number(),
-  })
-  .primaryKey("id");
-
-export const schema = createSchema({
-  tables: [message],
-});
-
-export type Schema = typeof schema;
+import { schema, Schema } from "@zero-test/drizzle/zero-schema.gen";
+export {
+  schema,
+  type Schema,
+  builder,
+} from "@zero-test/drizzle/zero-schema.gen";
 
 export const permissions = definePermissions<unknown, Schema>(schema, () => ({
-  message: ANYONE_CAN_DO_ANYTHING,
+  messageTable: ANYONE_CAN_DO_ANYTHING,
 }));

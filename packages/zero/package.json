@@ -2,7 +2,6 @@
   "name": "@zero-test/zero",
   "type": "module",
   "version": "0.0.0",
-  "packageManager": "pnpm@10.12.1",
   "exports": {
     ".": {
       "import": {
@@ -27,6 +26,7 @@
   },
   "dependencies": {
     "@rocicorp/zero": "^0.24.3000000000",
+    "@zero-test/drizzle": "workspace:*",
     "zod": "^4.1.13"
   }
 }

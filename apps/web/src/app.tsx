@@ -1,4 +1,4 @@
-import { useQuery, useZero } from "@rocicorp/zero/react";
+import { useQuery } from "@rocicorp/zero/react";
 import { messagesQuery } from "@zero-test/zero/queries";
 import { useState } from "react";
 import { clientZero } from "./client-zero";
@@ -20,7 +20,7 @@ export const App = () => {
         />
         <button
           onClick={() => {
-            clientZero.mutate.message.insert({ body });
+            clientZero.mutate.messageTable.insert({ body });
           }}
         >
           Send
